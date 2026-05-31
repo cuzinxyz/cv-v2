@@ -1,0 +1,791 @@
+<!--claude link: https://claude.ai/share/610f56db-5d9b-4aff-a9f5-88be2889d44f-->
+
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <title>CV – ĐỖ HỮU NHẬT</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&subset=vietnamese&display=swap"
+            rel="stylesheet"
+        />
+
+        <!--<link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap"
+            rel="stylesheet"
+        />-->
+
+        <link rel="stylesheet" href="./cv_claude.css" />
+    </head>
+    <body>
+        <div class="controls">
+            <div class="lang-toggle">
+                <button class="lang-btn active" onclick="setLang('en')">
+                    English
+                </button>
+                <button class="lang-btn" onclick="setLang('vi')">
+                    Tiếng Việt
+                </button>
+            </div>
+            <button class="print-btn" onclick="window.print()">
+                <!-- icon print -->
+                <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                >
+                    <rect x="3" y="1" width="10" height="8" rx="1" />
+                    <path d="M3 11H1V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4h-2" />
+                    <rect x="3" y="10" width="10" height="5" rx="1" />
+                </svg>
+                <span data-en>Print / Save as PDF</span>
+                <span data-vi>In / Lưu PDF</span>
+            </button>
+        </div>
+
+        <div id="cv">
+            <header class="cv-header">
+                <div class="header-top">
+                    <div class="name-block">
+                        <div class="name">ĐỖ HỮU NHẬT</div>
+
+                        <div class="title" data-en>
+                            Backend &amp; Fullstack Developer · Japanese Market
+                        </div>
+                        <div class="title" data-vi>
+                            Lập trình viên Backend &amp; Fullstack · Thị trường
+                            Nhật Bản
+                        </div>
+                    </div>
+
+                    <div class="header-stats">
+                        <div class="stat">
+                            <span class="stat-num">2+</span>
+                            <span class="stat-label" data-en>Years Exp.</span>
+                            <span class="stat-label" data-vi>Năm KN</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num">4</span>
+                            <span class="stat-label" data-en>Projects</span>
+                            <span class="stat-label" data-vi>Dự án</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num">8.8</span>
+                            <span class="stat-label" data-en>GPA</span>
+                            <span class="stat-label" data-vi>GPA</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-row">
+                    <span
+                        ><span class="c-dot"></span
+                        ><a href="mailto:your@email.com"
+                            >huunhat.work@gmail.com</a
+                        ></span
+                    >
+                    <span><span class="c-dot"></span>[+84 961 472 726]</span>
+                    <span><span class="c-dot"></span>Hà Nội, Việt Nam</span>
+                    <span
+                        ><span class="c-dot"></span
+                        ><a href="https://github.com/cuzinxyz" target="_blank"
+                            >github.com/cuzinxyz</a
+                        ></span
+                    >
+                    <!--<span
+                        ><span class="c-dot"></span
+                        ><a
+                            href="https://linkedin.com/in/yourhandle"
+                            target="_blank"
+                            >linkedin.com/in/yourhandle</a
+                        ></span
+                    >-->
+                </div>
+            </header>
+
+            <div class="cv-body">
+                <main class="cv-main">
+                    <section class="section">
+                        <div class="sec-title" data-en>
+                            Professional Summary
+                        </div>
+                        <div class="sec-title" data-vi>Tóm Tắt Chuyên Môn</div>
+
+                        <p class="summary" data-en>
+                            Results-driven Backend Developer with 2+ years
+                            delivering production systems for the Japanese
+                            market. Proficient across the full stack — from
+                            architecting REST APIs and TCP servers with Laravel
+                            and Node.js, to building frontends with React and
+                            Angular. Proven track record in legacy system
+                            migration, payment gateway integration (PayJP, 3D
+                            Secure), blockchain ecosystems, and high-throughput
+                            medical APIs on AWS. Consistently delivers with low
+                            defect rates and high system reliability.
+                        </p>
+                        <p class="summary" data-vi>
+                            Lập trình viên Backend với hơn 2 năm kinh nghiệm
+                            thực chiến, triển khai hệ thống production cho thị
+                            trường Nhật Bản. Thành thạo toàn stack — từ thiết kế
+                            REST API và TCP server với Laravel, Node.js, đến xây
+                            dựng giao diện với React và Angular. Có thành tích
+                            rõ ràng trong migration hệ thống legacy, tích hợp
+                            cổng thanh toán (PayJP, 3D Secure), hệ sinh thái
+                            blockchain và API y tế hiệu suất cao trên AWS — tỉ
+                            lệ lỗi thấp, độ ổn định cao.
+                        </p>
+                    </section>
+
+                    <section class="section">
+                        <div class="sec-title" data-en>
+                            Professional Experience
+                        </div>
+                        <div class="sec-title" data-vi>
+                            Kinh Nghiệm Làm Việc
+                        </div>
+
+                        <div class="exp">
+                            <div class="exp-header">
+                                <div class="exp-company">Newwave Solutions</div>
+                                <div class="exp-date" data-en>
+                                    Apr 2024 – Jun 2026
+                                </div>
+                                <div class="exp-date" data-vi>
+                                    04/2024 – 06/2026
+                                </div>
+                            </div>
+                            <div class="exp-role" data-en>
+                                Backend Developer / Fullstack Developer
+                            </div>
+                            <div class="exp-role" data-vi>
+                                Lập trình viên Backend / Fullstack
+                            </div>
+                            <div class="exp-location" data-en>
+                                Hanoi, Vietnam &nbsp;·&nbsp; Japanese Market
+                                Projects
+                            </div>
+                            <div class="exp-location" data-vi>
+                                Hà Nội, Việt Nam &nbsp;·&nbsp; Dự án thị trường
+                                Nhật Bản
+                            </div>
+
+                            <div class="project">
+                                <div class="project-title" data-en>
+                                    Mobile Ticketing &amp; Smart Parking System
+                                </div>
+                                <div class="project-title" data-vi>
+                                    Hệ Thống Bán Vé &amp; Đỗ Xe Thông Minh
+                                    (Mobile App)
+                                </div>
+                                <ul class="bullets">
+                                    <li data-en>
+                                        Architected and built 100% of REST API
+                                        for a mobile app covering parking
+                                        tickets, train tickets, and automated
+                                        in/out vehicle tracking via iBeacon.
+                                    </li>
+                                    <li data-vi>
+                                        Thiết kế và xây dựng 100% REST API cho
+                                        ứng dụng mobile: bán vé đậu xe, vé tàu,
+                                        tracking phương tiện vào/ra tự động qua
+                                        iBeacon.
+                                    </li>
+                                    <li data-en>
+                                        Integrated PayJP payment gateway with 3D
+                                        Secure authentication; optimized system
+                                        performance with Redis caching
+                                        strategies.
+                                    </li>
+                                    <li data-vi>
+                                        Tích hợp cổng thanh toán PayJP với xác
+                                        thực 3D Secure; tối ưu hiệu suất hệ
+                                        thống với Redis caching.
+                                    </li>
+                                    <!--<li data-en>
+                                        Designed and implemented coupon
+                                        management system with high-concurrency
+                                        handling — zero payment errors in
+                                        production.
+                                    </li>
+                                    <li data-vi>
+                                        Xây dựng hệ thống coupon với xử lý đồng
+                                        thời cao — zero lỗi thanh toán trên
+                                        production.
+                                    </li>-->
+                                </ul>
+                                <div class="tags">
+                                    <span class="tag">Laravel</span>
+                                    <span class="tag">Redis</span>
+                                    <span class="tag">REST API</span>
+                                    <span class="tag">PayJP</span>
+                                    <span class="tag">3D Secure</span>
+                                    <span class="tag">iBeacon</span>
+                                    <span class="tag">MySQL</span>
+                                </div>
+                            </div>
+
+                            <hr class="proj-divider" />
+
+                            <div class="project">
+                                <div class="project-title" data-en>
+                                    Gas Distribution System — Legacy Migration
+                                    (C# → Laravel 11)
+                                </div>
+                                <div class="project-title" data-vi>
+                                    Hệ Thống Phân Phối Gas — Migration Legacy
+                                    (C# → Laravel 11)
+                                </div>
+                                <ul class="bullets">
+                                    <li data-en>
+                                        Led full migration of a 10-year-old C#
+                                        gas sales platform to Laravel 11 while
+                                        maintaining business continuity with
+                                        minimal regression.
+                                    </li>
+                                    <li data-vi>
+                                        Dẫn dắt migration toàn bộ hệ thống bán
+                                        gas C# 10 năm tuổi sang Laravel 11, đảm
+                                        bảo hoạt động kinh doanh liên tục, tỉ lệ
+                                        lỗi thấp.
+                                    </li>
+                                    <li data-en>
+                                        Migrated legacy TCP server (desktop app)
+                                        to PHP TCP Server + Node.js web UI —
+                                        achieved
+                                        <strong>0% bug rate</strong>
+                                        post-launch.
+                                    </li>
+                                    <li data-vi>
+                                        Migration TCP server từ app desktop C#
+                                        sang PHP TCP Server + Node.js web UI —
+                                        đạt <strong>tỉ lệ bug = 0%</strong> sau
+                                        go-live.
+                                    </li>
+                                    <li data-en>
+                                        Developed new feature modules;
+                                        maintained full backward compatibility
+                                        with client's existing systems.
+                                        Containerized with Docker + AWS S3.
+                                    </li>
+                                    <li data-vi>
+                                        Phát triển các module mới, đảm bảo tương
+                                        thích ngược với hệ thống cũ của khách
+                                        hàng. Containerize với Docker + AWS S3.
+                                    </li>
+                                </ul>
+                                <div class="tags">
+                                    <span class="tag">Laravel 11</span>
+                                    <span class="tag">PHP TCP Server</span>
+                                    <span class="tag">Node.js</span>
+                                    <span class="tag">Docker</span>
+                                    <span class="tag">AWS S3</span>
+                                    <span class="tag">System Migration</span>
+                                </div>
+                            </div>
+
+                            <hr class="proj-divider" />
+
+                            <div class="project">
+                                <div class="project-title" data-en>
+                                    Blockchain Wallet &amp; Community Ecosystem
+                                </div>
+                                <div class="project-title" data-vi>
+                                    Ví Điện Tử &amp; Hệ Sinh Thái Cộng Đồng
+                                    Blockchain
+                                </div>
+                                <ul class="bullets">
+                                    <li data-en>
+                                        Built cryptocurrency wallet frontend
+                                        (Angular) and community forum (Flarum /
+                                        MithrilJS) with integrated crypto
+                                        payment and transaction flows.
+                                    </li>
+                                    <li data-vi>
+                                        Xây dựng frontend ví điện tử (Angular)
+                                        và forum cộng đồng blockchain (Flarum /
+                                        MithrilJS), tích hợp luồng thanh toán và
+                                        giao dịch crypto.
+                                    </li>
+                                    <li data-en>
+                                        Engineered robust file upload pipeline
+                                        supporting files up to
+                                        <strong>10 GB</strong> with on-chain
+                                        transaction recording; distributed via
+                                        AWS S3 + CloudFront CDN.
+                                    </li>
+                                    <li data-vi>
+                                        Xây dựng pipeline upload file lên đến
+                                        <strong>10 GB</strong> với ghi nhận
+                                        blockchain transaction; phân phối qua
+                                        AWS S3 + CloudFront CDN.
+                                    </li>
+                                </ul>
+                                <div class="tags">
+                                    <span class="tag">Angular</span>
+                                    <span class="tag">Flarum</span>
+                                    <span class="tag">MithrilJS</span>
+                                    <span class="tag">Blockchain</span>
+                                    <span class="tag">AWS S3</span>
+                                    <span class="tag">CloudFront</span>
+                                </div>
+                            </div>
+
+                            <hr class="proj-divider" />
+
+                            <div class="project">
+                                <div class="project-title" data-en>
+                                    Medical Tourism API Platform (Healthcare)
+                                </div>
+                                <div class="project-title" data-vi>
+                                    Nền Tảng API Du Lịch Y Tế (Healthcare)
+                                </div>
+                                <ul class="bullets">
+                                    <li data-en>
+                                        Solely designed system architecture
+                                        end-to-end: database schema, API
+                                        specification, and
+                                        <strong>100+ endpoints</strong> built
+                                        with NestJS and Next.js.
+                                    </li>
+                                    <li data-vi>
+                                        Thiết kế kiến trúc hệ thống từ đầu đến
+                                        cuối: DB schema, đặc tả API, xây dựng
+                                        <strong>100+ endpoint</strong> với
+                                        NestJS và Next.js.
+                                    </li>
+                                    <li data-en>
+                                        Implemented RBAC authorization with
+                                        fine-grained role-permission management;
+                                        integrated AWS DocumentDB
+                                        (MongoDB-compatible), MinIO, and Redis.
+                                    </li>
+                                    <li data-vi>
+                                        Xây dựng RBAC với phân quyền
+                                        role-permission; tích hợp AWS DocumentDB
+                                        (tương thích MongoDB), MinIO và Redis.
+                                    </li>
+                                    <li data-en>
+                                        Built DICOM medical file handling
+                                        pipeline and S3-based storage for large
+                                        imaging assets; designed for high
+                                        throughput with low latency.
+                                    </li>
+                                    <li data-vi>
+                                        Xây dựng pipeline xử lý file DICOM (ảnh
+                                        y tế) và lưu trữ S3 cho file lớn; thiết
+                                        kế cho hiệu suất cao, độ trễ thấp.
+                                    </li>
+                                </ul>
+                                <div class="tags">
+                                    <span class="tag">NestJS</span>
+                                    <span class="tag">Next.js</span>
+                                    <span class="tag">AWS DocumentDB</span>
+                                    <span class="tag">MongoDB</span>
+                                    <span class="tag">MinIO</span>
+                                    <span class="tag">Redis</span>
+                                    <span class="tag">DICOM</span>
+                                    <span class="tag">RBAC</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="section break-before">
+                        <div class="sec-title" data-en>Education</div>
+                        <div class="sec-title" data-vi>Học Vấn</div>
+
+                        <div class="edu-entry">
+                            <div class="edu-header">
+                                <div class="edu-school">
+                                    FPT Polytechnic Hà Nội
+                                </div>
+                                <div class="edu-date">[2021] – [2024]</div>
+                            </div>
+                            <div class="edu-degree" data-en>
+                                Associate Degree in Web Development
+                            </div>
+                            <div class="edu-degree" data-vi>Lập Trình Web</div>
+                            <ul class="bullets">
+                                <li data-en>
+                                    GPA: <strong>8.8 / 10</strong> — Graduated
+                                    with Distinction
+                                </li>
+                                <li data-vi>
+                                    GPA: <strong>8.8 / 10</strong> — Tốt nghiệp
+                                    Xuất Sắc
+                                </li>
+                                <!--<li data-en>
+                                    Capstone project: [Tên đồ án tốt nghiệp nếu
+                                    có]
+                                </li>
+                                <li data-vi>
+                                    Đồ án tốt nghiệp: [Tên đồ án nếu có]
+                                </li>-->
+                            </ul>
+                        </div>
+                    </section>
+
+                    <!-- ── PERSONAL PROJECTS ─────────────────── -->
+                    <section class="section">
+                        <div class="sec-title" data-en>Personal Projects</div>
+                        <div class="sec-title" data-vi>Dự Án Cá Nhân</div>
+
+                        <div class="project">
+                            <div class="project-title" data-en>
+                                KMov — Movie Streaming Website
+                                <a
+                                    href="https://kmov.xhunt.io.vn"
+                                    target="_blank"
+                                    style="
+                                        font-family: var(--sans);
+                                        font-size: 0.6rem;
+                                        font-weight: 500;
+                                        color: var(--accent);
+                                        text-decoration: none;
+                                        border-bottom: 1px solid #d8c2b8;
+                                        padding-bottom: 1px;
+                                        margin-left: 0.4rem;
+                                    "
+                                    >kmov.xhunt.io.vn ↗</a
+                                >
+                            </div>
+                            <div class="project-title" data-vi>
+                                KMov — Website Xem Phim
+                                <a
+                                    href="https://kmov.xhunt.io.vn"
+                                    target="_blank"
+                                    style="
+                                        font-family: var(--sans);
+                                        font-size: 0.6rem;
+                                        font-weight: 500;
+                                        color: var(--accent);
+                                        text-decoration: none;
+                                        border-bottom: 1px solid #d8c2b8;
+                                        padding-bottom: 1px;
+                                        margin-left: 0.4rem;
+                                    "
+                                    >kmov.xhunt.io.vn ↗</a
+                                >
+                            </div>
+                            <ul class="bullets">
+                                <li data-en>
+                                    Built a full-featured movie streaming web
+                                    app with Next.js, consuming public APIs for
+                                    content discovery and playback.
+                                </li>
+                                <li data-vi>
+                                    Xây dựng website xem phim đầy đủ tính năng
+                                    với Next.js, sử dụng public API để truy vấn
+                                    và phát nội dung.
+                                </li>
+                                <li data-en>
+                                    Implemented PWA (Progressive Web App)
+                                    support — installable on mobile and desktop
+                                    with offline-ready architecture.
+                                </li>
+                                <li data-vi>
+                                    Tích hợp PWA (Progressive Web App) — có thể
+                                    cài đặt trên mobile và desktop, hỗ trợ
+                                    offline.
+                                </li>
+                                <li data-en>
+                                    Applied lazy loading and image optimization
+                                    strategies for fast page loads; focused on
+                                    UI/UX refinement for smooth user experience.
+                                </li>
+                                <li data-vi>
+                                    Áp dụng lazy loading và tối ưu hình ảnh để
+                                    tăng tốc tải trang; tập trung tối ưu UI/UX
+                                    cho trải nghiệm mượt mà.
+                                </li>
+                            </ul>
+                            <div class="tags">
+                                <span class="tag">Next.js</span>
+                                <span class="tag">PWA</span>
+                                <span class="tag">REST API</span>
+                                <span class="tag">Lazy Loading</span>
+                                <span class="tag">UI/UX</span>
+                            </div>
+                        </div>
+                    </section>
+                </main>
+
+                <aside class="cv-sidebar">
+                    <div class="sb-section">
+                        <div class="sb-title" data-en>Technical Skills</div>
+                        <div class="sb-title" data-vi>Kỹ Năng</div>
+
+                        <div class="skill-group">
+                            <div class="skill-group-label">Backend</div>
+                            <div class="pills">
+                                <span class="pill hi">Laravel</span>
+                                <span class="pill hi">NestJS</span>
+                                <span class="pill hi">Node.js</span>
+                                <span class="pill">PHP</span>
+                                <span class="pill">WordPress</span>
+                                <span class="pill">Flarum</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-group">
+                            <div class="skill-group-label">Frontend</div>
+                            <div class="pills">
+                                <span class="pill hi">React</span>
+                                <span class="pill hi">Next.js</span>
+                                <span class="pill">Angular</span>
+                                <span class="pill">JavaScript</span>
+                                <span class="pill">MithrilJS</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-group">
+                            <div class="skill-group-label" data-en>
+                                Database &amp; Cache
+                            </div>
+                            <div class="skill-group-label" data-vi>
+                                Database &amp; Cache
+                            </div>
+                            <div class="pills">
+                                <span class="pill hi">MySQL</span>
+                                <span class="pill hi">Redis</span>
+                                <span class="pill">MongoDB</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-group">
+                            <div class="skill-group-label" data-en>
+                                Cloud &amp; DevOps
+                            </div>
+                            <div class="skill-group-label" data-vi>
+                                Cloud &amp; DevOps
+                            </div>
+                            <div class="pills">
+                                <span class="pill hi">AWS S3</span>
+                                <span class="pill hi">Docker</span>
+                                <span class="pill">CloudFront</span>
+                                <span class="pill">MinIO</span>
+                                <span class="pill">CI/CD</span>
+                                <span class="pill">Git</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-group">
+                            <div class="skill-group-label" data-en>
+                                Specialties
+                            </div>
+                            <div class="skill-group-label" data-vi>
+                                Chuyên Môn Khác
+                            </div>
+                            <div class="pills">
+                                <span class="pill">REST API Design</span>
+                                <span class="pill">RBAC / AuthN</span>
+                                <span class="pill">Payment API</span>
+                                <span class="pill">TCP Server</span>
+                                <span class="pill">DICOM</span>
+                                <span class="pill">Blockchain</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-group">
+                            <div class="skill-group-label" data-en>
+                                AI Tools
+                            </div>
+                            <div class="skill-group-label" data-vi>
+                                AI Tools
+                            </div>
+                            <div class="pills">
+                                <span class="pill hi">Claude Code</span>
+                                <span class="pill">Codex</span>
+                                <span class="pill">OpenCode</span>
+                                <span class="pill">Command Code</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sb-section">
+                        <div class="sb-title" data-en>Languages</div>
+                        <div class="sb-title" data-vi>Ngôn Ngữ</div>
+
+                        <div class="lang-item">
+                            <div class="lang-row">
+                                <span class="lang-name" data-en
+                                    >Vietnamese</span
+                                >
+                                <span class="lang-name" data-vi
+                                    >Tiếng Việt</span
+                                >
+                                <span class="lang-lv" data-en>Native</span>
+                                <span class="lang-lv" data-vi>Bản ngữ</span>
+                            </div>
+                            <div class="lang-track">
+                                <div
+                                    class="lang-fill"
+                                    style="width: 100%"
+                                ></div>
+                            </div>
+                        </div>
+
+                        <div class="lang-item">
+                            <div class="lang-row">
+                                <span class="lang-name" data-en>English</span>
+                                <span class="lang-name" data-vi>Tiếng Anh</span>
+                                <span class="lang-lv" data-en
+                                    >Technical reading</span
+                                >
+                                <span class="lang-lv" data-vi
+                                    >Đọc hiểu tài liệu kỹ thuật</span
+                                >
+                            </div>
+                            <div class="lang-track">
+                                <div class="lang-fill" style="width: 65%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sb-section">
+                        <div class="sb-title" data-en>Key Numbers</div>
+                        <div class="sb-title" data-vi>Thành Tích Nổi Bật</div>
+
+                        <div class="kpi-item">
+                            <span class="kpi-num">0%</span>
+                            <div class="kpi-desc" data-en>
+                                Bug rate on TCP server migration (C# →
+                                PHP/Node.js)
+                            </div>
+                            <div class="kpi-desc" data-vi>
+                                Tỉ lệ bug sau migration TCP server C# →
+                                PHP/Node.js
+                            </div>
+                        </div>
+
+                        <div class="kpi-item">
+                            <span class="kpi-num">100+</span>
+                            <div class="kpi-desc" data-en>
+                                API endpoints designed &amp; built solo (medical
+                                platform)
+                            </div>
+                            <div class="kpi-desc" data-vi>
+                                API endpoint thiết kế &amp; xây dựng độc lập
+                                (nền tảng y tế)
+                            </div>
+                        </div>
+
+                        <div class="kpi-item">
+                            <span class="kpi-num">10 GB</span>
+                            <div class="kpi-desc" data-en>
+                                Max file size handled in upload pipeline
+                                (blockchain storage)
+                            </div>
+                            <div class="kpi-desc" data-vi>
+                                File tối đa xử lý trong pipeline upload
+                                (blockchain storage)
+                            </div>
+                        </div>
+
+                        <div class="kpi-item">
+                            <span class="kpi-num">8.8/10</span>
+                            <div class="kpi-desc" data-en>
+                                GPA — Graduated with Distinction, FPT
+                                Polytechnic
+                            </div>
+                            <div class="kpi-desc" data-vi>
+                                GPA — Tốt nghiệp Xuất Sắc, FPT Polytechnic
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sb-section">
+                        <div class="sb-title" data-en>Core Competencies</div>
+                        <div class="sb-title" data-vi>Năng Lực Cốt Lõi</div>
+
+                        <ul class="soft-list">
+                            <li data-en>
+                                System design &amp; API architecture
+                            </li>
+                            <li data-vi>
+                                Thiết kế hệ thống &amp; kiến trúc API
+                            </li>
+
+                            <li data-en>
+                                Legacy system migration &amp; refactoring
+                            </li>
+                            <li data-vi>
+                                Migration &amp; tái cấu trúc hệ thống cũ
+                            </li>
+
+                            <li data-en>
+                                Technical documentation &amp; API specification
+                            </li>
+                            <li data-vi>
+                                Viết tài liệu kỹ thuật &amp; đặc tả API
+                            </li>
+
+                            <li data-en>
+                                Business analysis mindset, and problem-solving
+                                skills
+                            </li>
+                            <li data-vi>
+                                Tư duy phân tích nghiệp vụ và giải quyết vấn đề
+                            </li>
+
+                            <li data-en>Fast adaptation to new tech stacks</li>
+                            <li data-vi>
+                                Tiếp cận &amp; thích nghi công nghệ mới nhanh
+                            </li>
+
+                            <li data-en>
+                                Quality ownership — low defect delivery
+                            </li>
+                            <li data-vi>
+                                Chịu trách nhiệm chất lượng — tỉ lệ lỗi thấp
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- ── CERTIFICATIONS ─────────────────────── -->
+                    <div class="sb-section">
+                        <div class="sb-title" data-en>Achievements</div>
+                        <div class="sb-title" data-vi>
+                            Thành Tích & Giải Thưởng
+                        </div>
+
+                        <div class="kpi-item">
+                            <span class="kpi-num">🏆</span>
+                            <div class="kpi-desc" data-en>
+                                <strong
+                                    style="
+                                        color: var(--ink);
+                                        font-size: 0.72rem;
+                                    "
+                                    >Employee of the Month</strong
+                                ><br />
+                                December 2025 · Newwave Solutions
+                            </div>
+                            <div class="kpi-desc" data-vi>
+                                <strong
+                                    style="
+                                        color: var(--ink);
+                                        font-size: 0.72rem;
+                                    "
+                                    >Nhân Viên Xuất Sắc Nhất Tháng</strong
+                                ><br />
+                                Tháng 12/2025 · Newwave Solutions
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+
+        <script src="./cv_claude.js"></script>
+    </body>
+</html>
